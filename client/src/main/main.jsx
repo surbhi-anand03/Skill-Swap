@@ -101,7 +101,7 @@ const features = [
           <div className="flex gap-3">
             <a
               href="/login"
-              className="border px-5 py-2 rounded-lg"
+              className="border-violet-600 border text-violet-600 px-5 py-2 rounded-lg"
             >
               Log In
             </a>
@@ -159,7 +159,7 @@ const features = [
         <div className="flex flex-wrap gap-4 mt-10">
 
           <a
-            href="/"
+            href="/signup"
             className="bg-violet-600 hover:bg-violet-700 text-white px-8 py-4 rounded-2xl font-medium flex items-center gap-2 transition"
           >
             Get Started
@@ -610,7 +610,7 @@ const features = [
 
           <button className="bg-violet-600 hover:bg-violet-700 text-white px-8 py-4 rounded-xl font-medium flex items-center gap-2 transition">
 
-            <a href="/">Get Started for Free</a>
+            <a href="/signup">Get Started for Free</a>
 
             <ArrowRight size={18} />
 
