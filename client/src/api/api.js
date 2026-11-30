@@ -1,7 +1,12 @@
 import axios from "axios";
 
+// const API = axios.create({
+//   baseURL: "http://localhost:5000/api",
+// });
 const API = axios.create({
-  baseURL: "http://localhost:5000/api",
+  baseURL:
+    import.meta.env.REACT_APP_API_URL ||
+    "http://localhost:5000/api",
 });
 
 console.log(import.meta.env);
@@ -97,20 +102,25 @@ export const getAllRequests = async () => {
   };
 };
 
+// export const getNotifications = async () => {
+
+//   const token =
+//     localStorage.getItem("token");
+
+//   const res = await axios.get(
+//     "https://skillswap-backend-zobn.onrender.com/api/notification",
+//     {
+//       headers: {
+//         Authorization: `Bearer ${token}`
+//       }
+//     }
+//   );
+
+//   return res.data;
+// };
+
 export const getNotifications = async () => {
-
-  const token =
-    localStorage.getItem("token");
-
-  const res = await axios.get(
-    "https://skillswap-backend-zobn.onrender.com/api/notification",
-    {
-      headers: {
-        Authorization: `Bearer ${token}`
-      }
-    }
-  );
-
+  const res = await API.get("/notification");
   return res.data;
 };
 
